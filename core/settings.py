@@ -143,7 +143,6 @@ else:
 # Remetente padrão (vale também para a recuperação de senha)
 DEFAULT_FROM_EMAIL = f"Blog <{os.getenv('EMAIL_HOST_USER')}>"
 
-
 # Destinatário das mensagens do formulário de contato (configuração do próprio projeto)
 
 CONTACT_EMAIL = os.getenv('CONTACT_EMAIL', os.getenv('EMAIL_HOST_USER'))
