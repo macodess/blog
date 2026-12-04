@@ -18,7 +18,8 @@ urlpatterns = [
     ),
 
       # Páginas do menu Sobre
-    path('sobre-site/', views.sobre_site, name='sobre_site'),
-    path('sobre-autor/', views.sobre_autor, name='sobre_autor'),
-    path('privacidade/', views.privacidade, name='privacidade'),
+    path('about_site/', views.about_site, name='about_site'),
+    path('about_owner/', views.about_owner, name='about_owner'),
+    path('privacy/', views.privacy, name='privacy'),
 ]
+

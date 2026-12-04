@@ -8,4 +8,4 @@ from .profile import profile, edit_profile, PasswordChangeView
 from .register import register
 
 # Páginas do menu Sobre
-from .pages import sobre_site, sobre_autor, privacidade
+from .about import about_site, about_owner, privacy

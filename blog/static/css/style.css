@@ -42,4 +42,5 @@ body>footer { margin-top: .7rem; }
 @media screen and (min-width: 1400px) {
     /* xxg */
     .container-form { width: 50%; }
+    
 }
