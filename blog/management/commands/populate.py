@@ -46,6 +46,7 @@ USERS = [
         "password": "Senha@123",
         "username": "set",
     },
+  
 ]
 
 # Postagens fake
